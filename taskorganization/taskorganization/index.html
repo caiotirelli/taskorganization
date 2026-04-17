@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskOrganization</title>
+  <link rel="stylesheet" href="css/estilo.css" />
+</head>
+<body>
+
+  <div class="container">
+    <header class="header">
+      <h1>TaskOrganization</h1>
+      <p class="subtitulo">Organize suas tarefas de forma simples</p>
+    </header>
+
+    <main>
+      <section class="formulario">
+        <input
+          type="text"
+          id="inputTarefa"
+          class="input-tarefa"
+          placeholder="Digite uma nova tarefa..."
+          maxlength="100"
+        />
+        <button id="btnAdicionar" class="btn-adicionar">Adicionar</button>
+      </section>
+
+      <section class="filtros">
+        <button class="btn-filtro ativo" data-filtro="todas">Todas</button>
+        <button class="btn-filtro" data-filtro="pendentes">Pendentes</button>
+        <button class="btn-filtro" data-filtro="concluidas">Concluídas</button>
+      </section>
+
+      <section class="lista-section">
+        <div class="lista-header">
+          <span id="contadorPendentes" class="contador">0 pendentes</span>
+          <span id="contadorConcluidas" class="contador concluidas">0 concluídas</span>
+        </div>
+
+        <ul id="listaTarefas" class="lista-tarefas">
+          <li class="lista-vazia" id="listaVazia">
+            Nenhuma tarefa cadastrada ainda.
+          </li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
